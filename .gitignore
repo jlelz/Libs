@@ -1,8 +1,0 @@
-*.txt
-*.xml
-*.lua
-*.md
-Ace*
-LibStub
-CallbackHandler*
-AceLibs.zip
