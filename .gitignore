@@ -1,6 +1,8 @@
+.DS_Store
 Ace*
 CallbackHandler*
 LibStub*
+LibSharedMedia-3.0*
 *.txt
 *.toc
 *.xml
